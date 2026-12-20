@@ -6,3 +6,5 @@
 الرابط: https://islamictasneembms-lab.github.io/manar-preview/
 
 للدخول: اختاري «الدخول كمديرة» أو «الدخول كمعلمة» في شاشة الدخول.
+
+تطبيق المعاينة لأندرويد (64 بت): https://islamictasneembms-lab.github.io/manar-preview/Manar-Preview.apk
